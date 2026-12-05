@@ -988,65 +988,253 @@
   </div>
 
 
-  <!-- About US -->
-  <section class="text-gray-600 body-font">
-    <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
-      <div
-        class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
-        <h2 class="text-2xl font-semibold text-primary mb-3">About Us</h2>
-        <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-primary-dark">
-          Enersol Biopower Pvt Ltd
-          <br class="hidden lg:inline-block">Pioneering Sustainable Bioenergy Solutions
+<!-- =====================================================================
+  ABOUT US SECTION v3  (replace your existing "About US" <section> with this)
+  Uses your existing Tailwind CDN + tailwind.config colors.
+====================================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  #about-us { font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif; }
+  #about-us .au-photo { clip-path: url(#au-photo-clip); }
+</style>
+
+<!-- shared SVG: check icon + responsive clip shapes (objectBoundingBox = scales with any image size) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="au-check" viewBox="0 0 24 24">
+    <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M12 2a10 10 0 100 20 10 10 0 000-20zm4.7 7.7a1 1 0 00-1.4-1.4L10.5 13.1 8.7 11.3a1 1 0 00-1.4 1.4l2.5 2.5a1 1 0 001.4 0l5.5-5.5z"/>
+  </symbol>
+  <defs>
+    <clipPath id="au-photo-clip" clipPathUnits="objectBoundingBox">
+      <path d="M0.1766 0 H0.955 Q1 0 1 0.0726 V0.927 Q1 1 0.955 1 H0.0659 Q0 1 0.0075 0.891 L0.1347 0.0533 Q0.1422 0 0.1766 0 Z"/>
+    </clipPath>
+  </defs>
+</svg>
+
+<section id="about-us" class="relative overflow-hidden bg-gradient-to-b from-white to-slate-50 text-gray-700">
+
+  <!-- soft green background curves -->
+  <div class="pointer-events-none absolute -left-32 bottom-0 h-56 w-96 rounded-full bg-lime-100/60 blur-3xl"></div>
+  <div class="pointer-events-none absolute -right-32 bottom-8 h-56 w-96 rounded-full bg-lime-100/60 blur-3xl"></div>
+
+  <div class="container relative mx-auto px-5 pb-6 pt-12 lg:pb-8 lg:pt-16">
+
+    <div class="grid items-start gap-10 lg:grid-cols-[1.02fr_1fr] lg:gap-10 xl:gap-14">
+
+      <!-- ============ LEFT ============ -->
+      <div>
+        <div class="mb-3 flex items-center gap-3">
+          <span class="h-[3px] w-10 rounded bg-secondary"></span>
+          <h2 class="text-base font-extrabold uppercase tracking-wide text-primary-dark">About Us</h2>
+        </div>
+
+        <h1 class="font-extrabold leading-tight text-primary-dark">
+          <span class="block text-[28px] sm:text-[34px] xl:text-[40px]">Enersol Biopower Pvt Ltd</span>
+          <span class="mt-1 block text-lg sm:text-2xl xl:text-[28px]">Pioneering Sustainable Bioenergy Solutions</span>
         </h1>
-        <p class="mb-4 leading-relaxed">
-          At Enersol Biopower Pvt Ltd, we lead the way in bioenergy innovation, offering cutting-edge solutions that
-          redefine how energy is produced and consumed. As a trusted designer, manufacturer, supplier &amp; exporter, we
-          specialize in biomass gasifiers, biomass torrefaction plants, smokeless biomass stoves, biogas gensets etc.
+
+        <p class="mt-5 max-w-[640px] text-base leading-[1.75] text-gray-700">
+          At Enersol Biopower Pvt Ltd, we lead the way in bioenergy innovation, offering cutting-edge
+          solutions that redefine how energy is produced and consumed. As a trusted designer, manufacturer,
+          supplier &amp; exporter, we specialize in biomass gasifiers, biomass torrefaction plants,
+          smokeless biomass stoves, biogas gensets etc.
         </p>
-        <h4 class="text-xl font-semibold mb-3">Our Legacy of Innovation</h4>
-        <p class="mb-4 leading-relaxed">We introduced India’s first portable biomass gasifier, setting a new benchmark
-          in clean and efficient energy. Our solutions power rural electrification, replace diesel generators for
-          telecom towers, and provide eco-friendly energy alternatives for agro-industries.</p>
-        <p class="mb-4 leading-relaxed">Beyond gasification, our expertise extends to solar-powered smokeless biomass
-          stoves, thoughtfully designed
-          to address the frequent power outages in villages, especially during evening hours when women and children
-          need electricity the most. Our biomass stoves come equipped with a solar panel and battery, providing an
-          alternative power source for the household. Women can cook smokeless meals on the stove while children study
-          under its light, promoting health, convenience, and sustainability.</p>
 
-        <h4 class="text-xl font-semibold mb-3">Our Comprehensive Offerings</h4>
-        <ul class="list-disc list-inside mb-8 text-left">
-          <li>Biomass gasifiers</li>
-          <li>Biogas gensets and biogas plants</li>
-          <li>Smokeless Biomass Cook Stoves</li>
-          <li>Biomass torrefaction (biochar) plants</li>
-          <li>Solid-liquid separators (dewatering plants)</li>
-          <li>Biogas balloons</li>
-          <li>Biomass cutters and shredders</li>
-          <li>Dryers</li>
-          <li>Used oil distillation machines</li>
-          <li>Biomass Heat Burner</li>
-        </ul>
-        <div class="flex justify-center">
-          <a href="./pages/about-us.html"><button
-              class="inline-flex text-white bg-gradient-to-r from-primary to-secondary border-0 py-2 px-6 focus:outline-none hover:from-primary-dark hover:to-secondary-dark rounded text-lg">Learn
-              More</button></a>
-          <a href="./pages/contact-us.html">
-            <button
-              class="ml-4 inline-flex text-gray-700 bg-gray-100 border-0 py-2 px-6 focus:outline-none hover:bg-gray-200 rounded text-lg">Contact
-              Us</button>
+        <div class="mt-8 max-w-[640px]">
+
+          <!-- 1 -->
+          <div class="flex gap-4">
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-lime-50">
+              <svg class="h-7 w-7 text-secondary-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18h6M10 21h4M12 4a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V17h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 4z"/>
+                <path d="M12 1v1M3.5 5l.7.7M20.5 5l-.7.7M1.5 11h1M21.5 11h1"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-[19px] font-extrabold leading-snug text-primary-dark">Our Legacy of Innovation</h3>
+              <p class="mt-1 text-[15px] leading-[1.7] text-gray-700">
+                We introduced India’s first portable biomass gasifier, setting a new benchmark in clean and
+                efficient energy. Our solutions power rural electrification, replace diesel generators for
+                telecom towers, and provide eco-friendly energy alternatives for agro-industries.
+              </p>
+            </div>
+          </div>
+          <hr class="my-5 border-gray-200">
+
+          <!-- 2 -->
+          <div class="flex gap-4">
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-lime-50">
+              <svg class="h-7 w-7 text-secondary-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 4C10 4 4 9 4 15c0 2 1 4 3 5 7 1 13-4 13-16z"/>
+                <path d="M4 21c2-6 6-10 12-13"/>
+              </svg>
+            </div>
+            <div>
+              <h3 id="au-row2-title" class="text-[19px] font-extrabold leading-snug text-primary-dark">Extending Clean Energy Access</h3>
+              <p class="mt-1 text-[15px] leading-[1.7] text-gray-700">
+                Beyond gasification, our expertise extends to solar-powered smokeless biomass stoves,
+                thoughtfully designed to address the frequent power outages in villages, especially during
+                evening hours when women and children need light the most.
+              </p>
+            </div>
+          </div>
+          <hr class="my-5 border-gray-200">
+
+          <!-- 3 -->
+          <div class="flex gap-4">
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-lime-50">
+              <svg class="h-7 w-7 text-secondary-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="3"/>
+                <circle cx="5.5" cy="10" r="2.2"/>
+                <circle cx="18.5" cy="10" r="2.2"/>
+                <path d="M7 20v-2a5 5 0 0 1 10 0v2z"/>
+                <path d="M1.5 18v-1a3.5 3.5 0 0 1 4-3.4M22.5 18v-1a3.5 3.5 0 0 0-4-3.4"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-[19px] font-extrabold leading-snug text-primary-dark">People, Health &amp; Sustainability</h3>
+              <p class="mt-1 text-[15px] leading-[1.7] text-gray-700">
+                Our biomass stoves come equipped with a solar panel and battery, providing an alternative
+                power source for the household. Women can cook smokeless meals on the stove while children
+                study under its light, promoting health, convenience, and sustainability.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- buttons: fixed 40px height (inline style so no other CSS can stretch them) -->
+        <div id="au-btns" class="mt-9 flex flex-wrap items-center gap-3">
+          <a href="./pages/about-us.html"
+            style="height:40px;padding:0 20px;line-height:1;"
+            class="inline-flex min-w-[148px] items-center justify-center gap-2 rounded-md bg-gradient-to-r from-primary to-secondary text-sm font-semibold text-white transition hover:from-primary-dark hover:to-secondary-dark focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+            Learn More
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-
+          <a href="./pages/contact-us.html"
+            style="height:40px;padding:0 20px;line-height:1;"
+            class="inline-flex min-w-[128px] items-center justify-center rounded-md border border-primary-dark bg-white text-sm font-semibold text-primary-dark transition hover:bg-primary-dark hover:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+            Contact Us
+          </a>
         </div>
       </div>
-      <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
-        <img class="object-cover object-center rounded lazy" alt="Enersol Biopower"
-          src="https://ik.imagekit.io/enersolbiopower/enersol/index/erersollogo.webp"
-          data-src="https://ik.imagekit.io/enersolbiopower/enersol/index/About-us.webp" loading="lazy" decoding="async"
-          fetchpriority="low">
+
+      <!-- ============ RIGHT ============ -->
+      <div class="flex flex-col gap-7">
+
+        <!-- Photo: shapes = same approved design, fixed to the reference ratio so it lines up with the left column -->
+        <div id="au-photo-wrap" class="relative w-full pb-[2.8%] pr-[2.3%] pt-[3.5%] lg:shrink-0">
+          <svg class="absolute inset-0 h-full w-full" viewBox="0 0 684 456" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="au-green" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#C7D110"/>
+                <stop offset="1" stop-color="#9BCB1A"/>
+              </linearGradient>
+            </defs>
+            <path d="M440 452 L470 380 L684 250 V424 Q684 452 656 452 Z" fill="#03459B"/>
+            <path d="M16 252 L62 20 Q68 0 92 0 H342 Q364 0 364 22 V90 L92 90 L52 266 Q32 286 16 252 Z" fill="url(#au-green)"/>
+          </svg>
+          <img src="https://ik.imagekit.io/enersolbiopower/enersol/index/About-us.webp"
+            alt="Founder of Enersol Biopower addressing an audience"
+            class="au-photo relative block aspect-[668/413] w-full object-cover object-[50%_20%] lg:aspect-auto lg:h-full"
+            loading="lazy" decoding="async">
+        </div>
+
+        <!-- Offerings -->
+        <div id="au-offer" class="rounded-2xl bg-slate-100/80 px-5 py-5 sm:px-6">
+          <h3 class="text-xl font-extrabold text-primary-dark">Our Comprehensive Offerings</h3>
+
+          <div class="mt-3 grid gap-x-5 gap-y-2.5 sm:grid-cols-2">
+            <ul class="space-y-2.5 sm:border-r sm:border-gray-300 sm:pr-3">
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Biomass gasifiers</li>
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Biogas gensets and biogas plants</li>
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Smokeless Biomass Cook Stoves</li>
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Biomass torrefaction (biochar) plants</li>
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Solid-liquid separators (dewatering plants)</li>
+            </ul>
+            <ul class="space-y-2.5">
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Biogas balloons</li>
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Biomass cutters and shredders</li>
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Dryers</li>
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Used oil distillation machines</li>
+              <li class="flex items-center gap-2.5 text-sm text-gray-800"><svg class="h-5 w-5 shrink-0 text-secondary-dark"><use href="#au-check"/></svg>Biomass Heat Burner</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
-  </section>
+
+    <!-- ============ BOTTOM BLUE STRIP ============ -->
+    <div class="mt-10 rounded-2xl bg-primary-dark px-5 py-5 shadow-lg lg:mt-12 lg:flex lg:h-[92px] lg:items-center lg:px-6 lg:py-0">
+      <div class="grid w-full gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0">
+
+        <div class="flex items-center gap-3 lg:pr-4">
+          <svg class="h-10 w-10 shrink-0 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.2"/>
+            <path d="M12 2.5l1.3 2.4 2.7-.5.6 2.7 2.6.9-.9 2.6 1.8 2-1.8 2 .9 2.6-2.6.9-.6 2.7-2.7-.5L12 21.5l-1.3-2.4-2.7.5-.6-2.7-2.6-.9.9-2.6-1.8-2 1.8-2-.9-2.6 2.6-.9.6-2.7 2.7.5z"/>
+          </svg>
+          <div>
+            <h4 class="text-[17px] font-bold leading-tight text-white">Innovation-Driven</h4>
+            <p class="mt-0.5 text-[13px] leading-snug text-blue-100">Practical, field-tested solutions</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 lg:border-l lg:border-white/25 lg:px-5">
+          <svg class="h-10 w-10 shrink-0 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 4C10 4 4 9 4 15c0 2 1 4 3 5 7 1 13-4 13-16z"/>
+            <path d="M4 21c2-6 6-10 12-13"/>
+          </svg>
+          <div>
+            <h4 class="text-[17px] font-bold leading-tight text-white">Rural &amp; Urban Impact</h4>
+            <p class="mt-0.5 text-[13px] leading-snug text-blue-100">Clean energy for communities</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 lg:border-l lg:border-white/25 lg:px-5">
+          <svg class="h-10 w-10 shrink-0 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/>
+            <path d="M8.5 12l2.5 2.5 4.5-5"/>
+          </svg>
+          <div>
+            <h4 class="text-[17px] font-bold leading-tight text-white">Reliable &amp; Durable</h4>
+            <p class="mt-0.5 text-[13px] leading-snug text-blue-100">Built for real-world conditions</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 lg:border-l lg:border-white/25 lg:pl-5">
+          <svg class="h-10 w-10 shrink-0 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 6l2-3.5h3.5L15 5M17 5.5l2.2 3.8-2.2 3.2M7 13.5L5 17l2.2 3.5h5M17 20l-3.5-3.5 3.5-3.5M3.5 8.5l2.5-1-1-2.5"/>
+          </svg>
+          <div>
+            <h4 class="text-[17px] font-bold leading-tight text-white">Sustainable Future</h4>
+            <p class="mt-0.5 text-[13px] leading-snug text-blue-100">Turning waste into valuable energy</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  /* Desktop only: photo bottom lines up with the "Extending Clean Energy Access" heading.
+     The offerings box follows right after the photo with a fixed 28px gap (same as the mockup). */
+  (function () {
+    var wrap  = document.getElementById('au-photo-wrap');
+    var title = document.getElementById('au-row2-title');
+    if (!wrap || !title) return;
+    function fit() {
+      wrap.style.height = '';
+      if (window.innerWidth < 1024) return;
+      var top = wrap.getBoundingClientRect().top;
+      wrap.style.height = Math.max(title.getBoundingClientRect().bottom - top + 12, 200) + 'px';
+    }
+    window.addEventListener('resize', fit);
+    window.addEventListener('load', fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    fit();
+  })();
+</script>
+
   <!-- Why US -->
   <section class="text-gray-600 body-font bg-primary-dark">
     <div class="container px-5 py-24 mx-auto">

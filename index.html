@@ -48,7 +48,7 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.enersolbiopower.com/#organization",
+      "@id": "https://enersolbiopower.com/#organization",
       "name": "Enersol Biopower Private Limited",
       "alternateName": "Enersol Biopower",
       "url": "https://enersolbiopower.com/",
@@ -57,18 +57,12 @@
       "foundingDate": "1999",
       "founder": {
         "@type": "Person",
+        "@id": "https://enersolbiopower.com/#founder",
         "name": "Rai Singh Dahiya",
+        "jobTitle": "Founder, Enersol Biopower",
+        "url": "https://enersolbiopower.com/pages/our-story.html",
         "worksFor": {
-          "@type": "Organization",
-          "@id": "https://enersolbiopower.com/#organization",
-          "name": "Enersol Biopower Pvt. Ltd.",
-          "url": "https://enersolbiopower.com/",
-          "sameAs": [
-            "https://www.linkedin.com/company/enersol-biopower-pvt-ltd/",
-            "https://www.facebook.com/enersolbiopwr",
-            "https://www.instagram.com/enersol_biopower/",
-            "https://www.youtube.com/@enersolbiopower-wastetoenergy"
-          ]
+          "@id": "https://enersolbiopower.com/#organization"
         }
       },
       "areaServed": [
@@ -134,17 +128,17 @@
     },
     {
       "@type": "LocalBusiness",
-      "@id": "https://www.enersolbiopower.com/#localbusiness",
+      "@id": "https://enersolbiopower.com/#localbusiness",
       "name": "Enersol Biopower Private Limited",
       "image": "https://ik.imagekit.io/enersolbiopower/biomass-gasifier/5kw-Biomass-Gasifier.webp?tr=w-1200",
       "parentOrganization": {
         "@id": "https://enersolbiopower.com/#organization"
       },
-      "url": "https://www.enersolbiopower.com",
+      "url": "https://enersolbiopower.com/",
       "telephone": "+91-9414535665",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, VKI Road No. 19",
+        "streetAddress": "Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, Laxminarayanpura, VKI Road No. 19",
         "addressLocality": "Jaipur",
         "addressRegion": "Rajasthan",
         "postalCode": "302013",
@@ -181,16 +175,11 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://www.enersolbiopower.com/#website",
-      "url": "https://www.enersolbiopower.com/",
+      "@id": "https://enersolbiopower.com/#website",
+      "url": "https://enersolbiopower.com/",
       "name": "Enersol Biopower",
       "publisher": {
-        "@id": "https://www.enersolbiopower.com/#organization"
-      },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://www.enersolbiopower.com/search?q={search_term_string}",
-        "query-input": "required name=search_term_string"
+        "@id": "https://enersolbiopower.com/#organization"
       }
     }
   ]
@@ -399,54 +388,52 @@
     "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
-            ".hero-intro",
-            "h1",
-            ".about-intro p",
-            ".product-section h2"
+            "#about-us h1",
+            "#about-us h1 + p"
         ]
     }
 }
     </script>
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-        {
-            "@type": "Question",
-            "name": "What products does Enersol Biopower manufacture?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Enersol Biopower manufactures four clean energy products: biomass gasifiers (2kW–100kW), smokeless biomass stoves (institutional and industrial), biogas gensets (2kVA–100kVA), and biomass pyrolysis plants for biochar and bio-oil production."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Where is Enersol Biopower located?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Enersol Biopower Pvt. Ltd. is headquartered at Plot No. 57A, VKI Road No. 19, Jaipur, Rajasthan 302013, India. The company has been manufacturing biomass energy equipment since 1999."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Does Enersol Biopower export biomass energy products?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, Enersol Biopower exports biomass gasifiers, biogas gensets, and pyrolysis plants to Africa (including Ghana, Kenya), the Middle East (Yemen), and South Asian countries. The company has completed international projects with institutions such as KNUST Ghana and UNDP Yemen."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Who founded Enersol Biopower and what recognition has the company received?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Enersol Biopower was founded in 1999 by Rai Singh Dahiya. The company received India's Fifth National Grassroots Innovation Award in 2009, presented at Rashtrapati Bhavan, New Delhi, for innovation in biomass energy technology."
-            }
-        }
-    ]
+      "@type": "Question",
+      "name": "What products does Enersol Biopower manufacture?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enersol Biopower manufactures four clean energy products: biomass gasifiers (2kW–100kW), smokeless biomass stoves (institutional and industrial), biogas gensets (2kVA–100kVA), and biomass pyrolysis plants for biochar and bio-oil production."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Enersol Biopower located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enersol Biopower Pvt. Ltd. is headquartered at Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, Laxminarayanpura, VKI Road No. 19, Jaipur, Rajasthan 302013, India. The company has been manufacturing biomass energy equipment since 1999."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Enersol Biopower export biomass energy products?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, Enersol Biopower exports biomass gasifiers, biogas gensets, and pyrolysis plants to Africa (including Ghana, Kenya), the Middle East (Yemen, Saudi Arabia), and South Asian countries. The company has completed international projects with institutions such as KNUST Ghana, UNDP Yemen and Prince Sattam Bin Abdulaziz University in Saudi Arabia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who founded Enersol Biopower and what recognition has the company received?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enersol Biopower was founded in 1999 by Rai Singh Dahiya. The company received India's Fifth National Grassroots Innovation Award in 2009, presented at Rashtrapati Bhavan, New Delhi, for innovation in biomass energy technology."
+      }
+    }
+  ]
 }
-    </script>
+  </script>
 </head>
 
 <body>
@@ -613,8 +600,7 @@
 
         <!-- Get a Quote button (visible on large screens) -->
         <div class="hidden md:flex items-center justify-end md:flex-1 lg:w-0">
-          <a href="mailto:info@enersolbiopower.com?subject=Quote%20Request&amp;body=Hi%2C%20I%20would%20like%20to%20get%20a%20quote."
-            target="_blank"
+          <a href="./pages/contact-us.html"
             class="whitespace-nowrap text-base font-medium bg-white hover:bg-gray-100 text-gray-800 px-4 py-2 rounded-md">
             Get a Quote
           </a>
@@ -669,8 +655,7 @@
         </div>
         <div class="py-6 px-5 space-y-6">
           <div>
-            <a href="mailto:info@enersolbiopower.com?subject=Quote%20Request&amp;body=Hi%2C%20I%20would%20like%20to%20get%20a%20quote."
-              target="_blank"
+            <a href="./pages/contact-us.html"
               class="w-full flex items-center justify-center px-4 py-2 rounded-md text-base font-medium text-white bg-gray-800 hover:bg-secondary-dark">
               Get a Quote
             </a>
@@ -2298,6 +2283,55 @@
   </section>
 
 
+  <!-- FAQ Section (matches FAQPage schema in <head>) -->
+  <section id="faq" class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center text-primary-dark mb-10">Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        <div class="bg-white p-6 rounded-lg shadow">
+          <details class="group">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer list-none">
+              <h3 class="text-lg sm:text-xl font-semibold text-primary-dark">What products does Enersol Biopower manufacture?</h3>
+              <span class="text-2xl text-primary-dark group-open:hidden" aria-hidden="true">+</span>
+              <span class="text-2xl text-primary-dark hidden group-open:block" aria-hidden="true">&minus;</span>
+            </summary>
+            <p class="text-gray-700 mt-3 leading-relaxed">Enersol Biopower manufactures four clean energy products: biomass gasifiers (2kW–100kW), smokeless biomass stoves (institutional and industrial), biogas gensets (2kVA–100kVA), and biomass pyrolysis plants for biochar and bio-oil production.</p>
+          </details>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow">
+          <details class="group">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer list-none">
+              <h3 class="text-lg sm:text-xl font-semibold text-primary-dark">Where is Enersol Biopower located?</h3>
+              <span class="text-2xl text-primary-dark group-open:hidden" aria-hidden="true">+</span>
+              <span class="text-2xl text-primary-dark hidden group-open:block" aria-hidden="true">&minus;</span>
+            </summary>
+            <p class="text-gray-700 mt-3 leading-relaxed">Enersol Biopower Pvt. Ltd. is headquartered at Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, Laxminarayanpura, VKI Road No. 19, Jaipur, Rajasthan 302013, India. The company has been manufacturing biomass energy equipment since 1999.</p>
+          </details>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow">
+          <details class="group">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer list-none">
+              <h3 class="text-lg sm:text-xl font-semibold text-primary-dark">Does Enersol Biopower export biomass energy products?</h3>
+              <span class="text-2xl text-primary-dark group-open:hidden" aria-hidden="true">+</span>
+              <span class="text-2xl text-primary-dark hidden group-open:block" aria-hidden="true">&minus;</span>
+            </summary>
+            <p class="text-gray-700 mt-3 leading-relaxed">Yes, Enersol Biopower exports biomass gasifiers, biogas gensets, and pyrolysis plants to Africa (including Ghana, Kenya), the Middle East (Yemen, Saudi Arabia), and South Asian countries. The company has completed international projects with institutions such as KNUST Ghana, UNDP Yemen and Prince Sattam Bin Abdulaziz University in Saudi Arabia.</p>
+          </details>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow">
+          <details class="group">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer list-none">
+              <h3 class="text-lg sm:text-xl font-semibold text-primary-dark">Who founded Enersol Biopower and what recognition has the company received?</h3>
+              <span class="text-2xl text-primary-dark group-open:hidden" aria-hidden="true">+</span>
+              <span class="text-2xl text-primary-dark hidden group-open:block" aria-hidden="true">&minus;</span>
+            </summary>
+            <p class="text-gray-700 mt-3 leading-relaxed">Enersol Biopower was founded in 1999 by Rai Singh Dahiya. The company received India's Fifth National Grassroots Innovation Award in 2009, presented at Rashtrapati Bhavan, New Delhi, for innovation in biomass energy technology.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="py-16 bg-gray-500">
     <div class="max-w-7xl mx-auto px-6">
       <h2 class="text-4xl font-bold text-center text-white mb-12">Contact Us</h2>
@@ -2307,18 +2341,18 @@
           <div>
             <h3 class="text-2xl font-semibold text-white">Head Office</h3>
             <p class="text-white mt-2">Enersol Biopower Private Limited
-              Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, laxminarayanpura, VKI Road No .19, Jaipur-302013</p>
+              Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, Laxminarayanpura, VKI Road No. 19, Jaipur-302013</p>
           </div>
           <div>
             <h3 class="text-2xl font-semibold text-white">Factory</h3>
             <p class="text-white mt-2">Enersol Biopower Private Limited
-              Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, laxminarayanpura, VKI Road No .19, Jaipur-302013</p>
+              Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, Laxminarayanpura, VKI Road No. 19, Jaipur-302013</p>
           </div>
           <div>
             <h3 class="text-2xl font-semibold text-white">Call Us</h3>
             <p class="text-white mt-2">
               <a href="tel:+919414535665" class="hover:underline">+91 9414535665</a> <br>
-              <a href="tel:+917073495200" class="hover:underline">+91 8239554433</a>
+              <a href="tel:+918239554433" class="hover:underline">+91 8239554433</a>
             </p>
           </div>
           <div>
@@ -2500,7 +2534,7 @@
                 <!-- Address Icon -->
                 <i class="ri-map-pin-fill mr-2 text-white"></i>
                 <span class="block">Enersol Biopower Private Limited
-                  Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, laxminarayanpura, VKI Road No .19, Jaipur-302013</span>
+                  Plot No. 57 A, Vrindavan Vihar, Akeda Dunder, Laxminarayanpura, VKI Road No. 19, Jaipur-302013</span>
               </li>
               <!-- Phone -->
               <li class="text-gray-300 flex items-start">
@@ -2527,39 +2561,33 @@
 
     <div class="brand-logo flex flex-wrap items-center justify-center bg-white p-2 sm:p-4 gap-3 sm:gap-6">
 
-      <img src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/nif-logo-1.webp" alt="NIF Logo"
-        data-src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/nif-logo-1.webp" loading="lazy"
+      <img src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/nif-logo-1.webp" alt="NIF Logo" loading="lazy"
         decoding="async" fetchpriority="low"
-        class="lazy h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
+        class="h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
 
-      <img src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/gian.webp" alt="GIAN"
-        data-src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/gian.webp" loading="lazy" decoding="async"
-        fetchpriority="low" class="lazy h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
+      <img src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/gian.webp" alt="GIAN" loading="lazy" decoding="async"
+        fetchpriority="low" class="h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
 
       <img
         src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/pngtree-swachh-bharat-logo-in-hindi-png-image_6218634.webp"
         alt="Swachh Bharat"
-        data-src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/pngtree-swachh-bharat-logo-in-hindi-png-image_6218634.webp"
         loading="lazy" decoding="async" fetchpriority="low"
-        class="lazy h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
+        class="h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
 
       <img src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/junagadh_agriculture_university.webp"
-        alt="Junagadh Agriculture University"
-        data-src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/junagadh_agriculture_university.webp"
+        alt="ISO 9001:2015 Certified"
         loading="lazy" decoding="async" fetchpriority="low"
-        class="lazy h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
+        class="h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
 
       <img src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/sustainable-energy.webp?updatedAt=1762515792165"
         alt="Sustainable Energy"
-        data-src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/sustainable-energy.webp?updatedAt=1762515792165"
         loading="lazy" decoding="async" fetchpriority="low"
-        class="lazy h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
+        class="h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
 
       <img src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/Make_In_India_new.webp?updatedAt=1754911304078"
         alt="Make in India"
-        data-src="https://ik.imagekit.io/enersolbiopower/enersol/about-us/Make_In_India_new.webp?updatedAt=1754911304078"
         loading="lazy" decoding="async" fetchpriority="low"
-        class="lazy h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
+        class="h-auto max-h-16 sm:max-h-32 transition-transform duration-300 hover:scale-110">
 
     </div>
 
